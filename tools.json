@@ -1,0 +1,26 @@
+[
+  {
+    "name": "nmap",
+    "desc": "Scanner for your own network",
+    "category": "Network",
+    "repo": "https://github.com/nmap/nmap",
+    "install": "apt install nmap -y",
+    "icon": "🌐"
+  },
+  {
+    "name": "python3",
+    "desc": "Python for learning",
+    "category": "System",
+    "repo": "",
+    "install": "apt install python3 -y",
+    "icon": "🐍"
+  },
+  {
+    "name": "git",
+    "desc": "Download code from GitHub",
+    "category": "System",
+    "repo": "",
+    "install": "apt install git -y",
+    "icon": "📦"
+  }
+]
