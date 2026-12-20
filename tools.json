@@ -1,26 +1,22 @@
-[
-  {
-    "name": "nmap",
-    "desc": "Scanner for your own network",
-    "category": "Network",
-    "repo": "https://github.com/nmap/nmap",
-    "install": "apt install nmap -y",
-    "icon": "🌐"
-  },
-  {
-    "name": "python3",
-    "desc": "Python for learning",
-    "category": "System",
-    "repo": "",
-    "install": "apt install python3 -y",
-    "icon": "🐍"
-  },
-  {
-    "name": "git",
-    "desc": "Download code from GitHub",
-    "category": "System",
-    "repo": "",
-    "install": "apt install git -y",
-    "icon": "📦"
-  }
+{"name":"proxychains","desc":"Proxy chains","category":"Kali","install":"apt install proxychains -y","icon":"⛓️"},
+  {"name":"tor","desc":"Anonymity network","category":"Kali","install":"apt install tor -y","icon":"🧅"},
+  {"name":"ffuf","desc":"Web fuzzing lab","category":"Kali","install":"apt install ffuf -y","icon":"💨"},
+  {"name":"wfuzz","desc":"Web fuzzer","category":"Kali","install":"apt install wfuzz -y","icon":"💨"},
+  {"name":"patator","desc":"Bruteforce lab","category":"Kali","install":"apt install patator -y","icon":"🔨"},
+  {"name":"cupp","desc":"Password profiler lab","category":"Kali","install":"apt install cupp -y","icon":"👤"},
+  {"name":"airgeddon","desc":"WiFi audit own network","category":"Kali","install":"apt install airgeddon -y","icon":"📶"},
+  {"name":"fern-wifi-cracker","desc":"WiFi cracker lab","category":"Kali","install":"apt install fern-wifi-cracker -y","icon":"📶"},
+  {"name":"kismet","desc":"Wireless detector","category":"Kali","install":"apt install kismet -y","icon":"📡"},
+  {"name":"mdk3","desc":"WiFi testing lab","category":"Kali","install":"apt install mdk3 -y","icon":"📶"},
+  {"name":"hostapd","desc":"Access point lab","category":"Kali","install":"apt install hostapd -y","icon":"📡"},
+  {"name":"dnsmasq","desc":"DNS server","category":"Kali","install":"apt install dnsmasq -y","icon":"🌐"},
+  {"name":"xhydra","desc":"Hydra GUI","category":"Kali","install":"apt install xhydra -y","icon":"🔑"},
+  {"name":"ophcrack","desc":"Password cracker lab","category":"Kali","install":"apt install ophcrack -y","icon":"🔓"},
+  {"name":"samdump2","desc":"SAM dump lab","category":"Kali","install":"apt install samdump2 -y","icon":"💾"},
+  {"name":"chntpw","desc":"Windows password reset lab","category":"Kali","install":"apt install chntpw -y","icon":"🪟"},
+  {"name":"enum4linux","desc":"SMB enum lab","category":"Kali","install":"apt install enum4linux -y","icon":"🐧"},
+  {"name":"smbmap","desc":"SMB mapper","category":"Kali","install":"apt install smbmap -y","icon":"🗺️"},
+  {"name":"nbtscan","desc":"NetBIOS scanner","category":"Kali","install":"apt install nbtscan -y","icon":"🔍"},
+  {"name":"onesixtyone","desc":"SNMP scanner","category":"Kali","install":"apt install onesixtyone -y","icon":"📡"},
+  {"name":"snmp-check","desc":"SNMP enum","category":"Kali","install":"apt install snmp-check -y","icon":"✅"}
 ]
